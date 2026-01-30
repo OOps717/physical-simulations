@@ -64,7 +64,7 @@ export default function Pages(props) {
   return (
     <Box style={styles.root}>
       <AppBar position="fixed" sx={{ height: "6vh", width: "100%" }}>
-        <Container maxWidth={true}>
+        <Container maxWidth={false}>
           {
             <Toolbar disableGutters variant="dense">
               <Box sx={{ flexGrow: 1, display: { xs: "none", md: "flex" } }}>
